@@ -12,7 +12,7 @@
 </style></head>
 <body><nav><a href="index.html">首頁 Home</a><a href="privacy.html">隱私權政策 Privacy</a><a href="terms.html">服務條款 Terms</a><a href="delete-account.html">刪除帳號 Delete account</a></nav>
 <h1>鼠鼠王國 隱私權政策</h1>
-<p class="meta">生效日 2026-12-02</p>
+<p class="meta">生效日 2026-12-12</p>
 <div class="lang">English version below ↓</div>
 
 <p>本政策說明 AndyRock（以下稱「我們」）在你使用手機遊戲「鼠鼠王國」（以下稱「本遊戲」）時，會蒐集哪些資料、為什麼、依據什麼、保存多久、交給誰，以及你有哪些權利。本遊戲由個人開發者製作。本政策也適用於歐洲經濟區（EEA）、英國與瑞士的玩家（以下合稱「歐洲玩家」），其中依歐盟《一般資料保護規則》（GDPR）、英國 GDPR 與瑞士《聯邦資料保護法》必須告知的事項，都寫在下面。</p>
@@ -30,7 +30,7 @@
 <tr><td>廣告相關資料</td><td>本遊戲使用 Google AdMob 顯示廣告（獎勵廣告、插頁廣告）。AdMob 會依其政策取得裝置的廣告識別碼、App set ID、IP 位址（可用來推估大致位置）、與廣告的互動，以及應用程式與 SDK 的效能和診斷資料（包括當機記錄（崩潰日誌）、應用程式啟動時間、停止回應率、耗電量），用於廣告、分析與防止詐欺。播放獎勵廣告時，遊戲會把你的玩家編號和一次性的廣告憑證編號交給 AdMob；看完後 Google 會把它們連同驗證簽章送回我們的伺服器，我們據此發放獎勵。詳見「四、廣告與同意」。</td></tr>
 <tr><td>技術資料</td><td>遊戲版本、作業系統、連線時的 IP 位址與請求紀錄（伺服器日誌，用來除錯、維護與防止濫用）。</td></tr>
 <tr><td>錯誤診斷資料</td><td>為了改善穩定性，遊戲在啟動或登入發生錯誤時會傳送錯誤診斷資料（錯誤代碼、發生在哪一步、遊戲版本、手機型號、系統版本、語言），不包含玩家編號或其他可直接識別你的資料。</td></tr>
-<tr><td>意見回饋（抓蟲蟲、許願池）</td><td>你主動送出回報時：你寫的文字、你從相簿選的截圖（最多 3 張，可以不附）、玩家 ID、遊戲版本、手機型號、系統版本、最後玩的關卡，以及你是否勾選「想被公開表揚」。用來修正問題、評估許願、發放回報獎勵。每筆回報會以通知信（透過 Gmail 寄送）寄到開發者信箱，截圖作為附件。</td></tr>
+<tr><td>意見回饋（抓蟲蟲、許願池）</td><td>你主動送出回報時：你寫的文字、你從相簿選的截圖（最多 3 張，可以不附）、玩家 ID、遊戲版本、手機型號、系統版本、最後玩的關卡，以及你是否勾選「想被公開表揚」。用來修正問題、評估許願、發放回報獎勵。截圖由你的手機直接上傳到 Google Cloud Storage（美國區域）保存，只有你本人能在遊戲內用短效連結看到。每筆回報會以通知信（透過 Gmail 寄送）寄到開發者信箱，信裡不附截圖，只附 7 天內有效的看圖連結。</td></tr>
 <tr><td>應用程式內評分、應用程式內更新</td><td>遊戲可能請 Google Play 跳出評分視窗或更新提示。這些由 Google Play 處理，本遊戲不會知道你有沒有評分、評了幾星。</td></tr>
 </table>
 <p>我們不會要求你提供真實姓名、地址、電話、生日；也不會存取你的麥克風、相機、位置、聯絡人。相簿只有在你送出抓蟲蟲／許願池回報、主動從相簿選截圖時，才會上傳你選的那幾張（最多 3 張）；本遊戲是透過系統的選圖畫面取得那張圖，不會讀取相簿裡其他照片，也不需要「存取相簿」權限。iOS 版目前沒有附截圖的功能。本遊戲自己沒有使用第三方分析或當機回報服務（例如 Firebase Analytics、Crashlytics）；但廣告用的 Google AdMob 會依其政策收集當機記錄等效能資料，見上表「廣告相關資料」。</p>
@@ -64,7 +64,7 @@
 <h2>五、資料交給誰（第三方服務）</h2>
 <p><strong>替我們處理資料的服務供應商（處理者）</strong>——只依我們的指示、為提供本遊戲處理資料：</p>
 <ul>
-<li>Google Cloud（Cloud Run、Cloud Logging 等，新加坡機房）：遊戲伺服器、伺服器日誌。</li>
+<li>Google Cloud（Cloud Run、Cloud Logging 等，新加坡機房）：遊戲伺服器、伺服器日誌。Google Cloud Storage（美國區域）：意見回饋的截圖。</li>
 <li>Neon（資料庫代管，新加坡機房）：遊戲資料庫。</li>
 <li>Gmail（Google）：把意見回饋的通知信寄到開發者信箱。</li>
 </ul>
@@ -76,7 +76,7 @@
 <p>除了上述服務與法律要求（例如主管機關依法要求）之外，我們不會把你的資料提供給其他人。</p>
 
 <h2>六、資料存放與跨境傳輸</h2>
-<p>本遊戲的伺服器放在 Google Cloud（新加坡機房），資料庫由 Neon 代管（同樣位於新加坡）；我們（控制者）位於台灣；Google 的部分服務會在美國等地處理資料。所以你的資料可能被傳送到你居住國家以外的地方，包括沒有獲得歐盟執委會「適足性認定」的國家。對歐洲玩家的資料，我們依靠下列保障：</p>
+<p>本遊戲的伺服器放在 Google Cloud（新加坡機房），資料庫由 Neon 代管（同樣位於新加坡）；我們（控制者）位於台灣；Google 的部分服務會在美國等地處理資料，意見回饋的截圖存放在 Google Cloud Storage 的美國區域。所以你的資料可能被傳送到你居住國家以外的地方，包括沒有獲得歐盟執委會「適足性認定」的國家。對歐洲玩家的資料，我們依靠下列保障：</p>
 <ul>
 <li>Google Cloud 與 Neon：其資料處理條款所含的歐盟執委會標準契約條款（SCC，以及英國、瑞士的對應版本）。</li>
 <li>Google 在美國的處理：該公司加入的「歐美資料隱私框架」（EU-U.S. Data Privacy Framework，以及英國延伸、瑞士-美國框架）或標準契約條款。</li>
@@ -93,7 +93,7 @@
 <li>購買紀錄：刪除帳號後，會以<strong>去識別化</strong>的方式保留（移除帳號識別碼、裝置識別碼、暱稱；只留訂單編號、購買憑證、商品、金額、時間與退款狀態），保存到法令要求保存交易紀錄的期間屆滿、而且不會再發生退款爭議為止。</li>
 <li>伺服器日誌（含 IP 位址）：保存一段合理期間（通常不超過 90 天）後由平台自動刪除。</li>
 <li>錯誤診斷資料：用來分析問題，最長保存 1 年。</li>
-<li>意見回饋：回報處理完成後 30 天刪除截圖、60 天刪除整筆（文字與其他資料）。還沒處理、或回報獎勵還沒領的回報會保留到處理完、領完為止，再照上面的天數刪除。刪除帳號時，你的回報與截圖會一起刪除。開發者信箱裡的通知信，你可以寫信要求一併刪除。</li>
+<li>意見回饋：截圖在上傳後 31 天自動刪除；如果回報在那之前就處理完，截圖會在處理完成後 30 天刪除——兩者以先到的為準，所以截圖最長保存 31 天。整筆回報（文字與其他資料）在處理完成後 60 天刪除；還沒處理、或回報獎勵還沒領的回報，文字會保留到處理完、領完為止，再照上面的天數刪除（截圖不延長，照樣最晚 31 天刪除）。刪除帳號時，你的回報與截圖會立即一起刪除。通知信裡的看圖連結 7 天後失效；開發者信箱裡的通知信，你可以寫信要求一併刪除。</li>
 <li>廣告同意紀錄：存在你的手機上，移除遊戲或在「隱私權選項」更改時更新。</li>
 </ul>
 
@@ -133,7 +133,7 @@
 <hr>
 
 <h1>Mouse Kingdom: Where's the Mouse — Privacy Policy</h1>
-<p class="meta">Effective 2026-12-02</p>
+<p class="meta">Effective 2026-12-12</p>
 <p>This policy explains what data AndyRock ("we") collects when you play the mobile game "Mouse Kingdom: Where's the Mouse" (the "Game"), why, on what legal basis, how long it is kept, who receives it, and your rights. The Game is made by an individual developer. This policy also covers players in the European Economic Area (EEA), the United Kingdom and Switzerland ("European players"); the information required by the EU General Data Protection Regulation (GDPR), the UK GDPR and the Swiss Federal Act on Data Protection is set out below.</p>
 
 <h2>1. Who is responsible for your data (controller)</h2>
@@ -149,7 +149,7 @@
 <tr><td>Advertising data</td><td>The Game shows ads via Google AdMob (rewarded and interstitial). Under its own policies AdMob collects the device advertising ID, app set ID, IP address (which may be used to estimate general location), ad interactions, and performance and diagnostic data about the app and the SDK (including crash logs, app launch time, hang rate and energy usage), for advertising, analytics and fraud prevention. When a rewarded ad is shown, the Game passes your in-game player number and a one-time ad ticket number to AdMob; after you finish the ad, Google sends them back to our server with a verification signature so we can grant the reward. See "4. Ads and consent".</td></tr>
 <tr><td>Technical data</td><td>Game version, OS, IP address and request logs when connecting (server logs, for debugging, maintenance and abuse prevention).</td></tr>
 <tr><td>Error diagnostics</td><td>To improve stability, when an error occurs during start-up or sign-in the Game sends error diagnostic data (error code, the step where it happened, game version, device model, OS version, language). It does not include your player ID or other data that directly identifies you.</td></tr>
-<tr><td>Feedback (Bug Hunt, Wishing Well)</td><td>When you choose to send a report: the text you write, screenshots you pick from your photo library (up to 3, optional), player ID, game version, device model, OS version, the last level you played, and whether you ticked "public shout-out". Used to fix problems, evaluate wishes and grant report rewards. Each report is emailed (via Gmail) to the developer's mailbox as a notification, with the screenshots attached.</td></tr>
+<tr><td>Feedback (Bug Hunt, Wishing Well)</td><td>When you choose to send a report: the text you write, screenshots you pick from your photo library (up to 3, optional), player ID, game version, device model, OS version, the last level you played, and whether you ticked "public shout-out". Used to fix problems, evaluate wishes and grant report rewards. Screenshots are uploaded directly from your phone to Google Cloud Storage (United States region) and stored there; only you can view them in the Game, through short-lived links. Each report is emailed (via Gmail) to the developer's mailbox as a notification; the email does not contain the screenshots, only links to view them that expire after 7 days.</td></tr>
 <tr><td>In-app rating and in-app updates</td><td>The Game may ask Google Play to show its rating dialog or update prompt. These are handled by Google Play; the Game never learns whether you rated it or how many stars you gave.</td></tr>
 </table>
 <p>We do not ask for your real name, address, phone number or date of birth, and we do not access your microphone, camera, location or contacts. Photos are uploaded only when you send a Bug Hunt / Wishing Well report and pick screenshots yourself (up to 3); the Game receives only the pictures you choose through the system picker, never reads any other photos, and does not need photo-library permission. The iOS version currently has no screenshot feature. The Game itself does not use third-party analytics or crash-reporting services (such as Firebase Analytics or Crashlytics); however, Google AdMob, which serves the Game's ads, collects crash logs and other performance data under its own policies — see "Advertising data" in the table above.</p>
@@ -183,7 +183,7 @@
 <h2>5. Who receives your data (third-party services)</h2>
 <p><strong>Service providers that process data on our behalf (processors)</strong> — only on our instructions and only to provide the Game:</p>
 <ul>
-<li>Google Cloud (Cloud Run, Cloud Logging, etc., Singapore region): game servers and server logs.</li>
+<li>Google Cloud (Cloud Run, Cloud Logging, etc., Singapore region): game servers and server logs. Google Cloud Storage (United States region): feedback screenshots.</li>
 <li>Neon (managed database, Singapore region): the game database.</li>
 <li>Gmail (Google): sending feedback notification emails to the developer's mailbox.</li>
 </ul>
@@ -195,7 +195,7 @@
 <p>Apart from these services and where required by law (for example, a lawful request from an authority), we do not share your data with anyone.</p>
 
 <h2>6. Storage and international transfers</h2>
-<p>The Game's servers run on Google Cloud (Singapore region) and the database is hosted by Neon (also in Singapore); we (the controller) are based in Taiwan; some Google services process data in the United States and elsewhere. Your data may therefore be transferred outside your country, including to countries without an EU adequacy decision. For European players' data we rely on these safeguards:</p>
+<p>The Game's servers run on Google Cloud (Singapore region) and the database is hosted by Neon (also in Singapore); we (the controller) are based in Taiwan; some Google services process data in the United States and elsewhere, and feedback screenshots are stored in a United States region of Google Cloud Storage. Your data may therefore be transferred outside your country, including to countries without an EU adequacy decision. For European players' data we rely on these safeguards:</p>
 <ul>
 <li>Google Cloud and Neon: the European Commission's Standard Contractual Clauses (SCCs, and the UK and Swiss equivalents) included in their data processing terms.</li>
 <li>Processing by Google in the United States: the EU-U.S. Data Privacy Framework (with the UK Extension and the Swiss-U.S. framework) under which Google is certified, or Standard Contractual Clauses.</li>
@@ -212,7 +212,7 @@
 <li>Purchase records: after account deletion they are kept in <strong>de-identified</strong> form (account ID, device ID and nickname removed; only order ID, purchase token, product, amount, time and refund status remain) until the legal period for keeping transaction records has expired and no refund dispute can arise.</li>
 <li>Server logs (including IP addresses): kept for a reasonable period (normally no more than 90 days), then deleted automatically by the platform.</li>
 <li>Error diagnostics: used to analyse problems and kept for at most 1 year.</li>
-<li>Feedback: screenshots are deleted 30 days after the report is resolved, and the whole report (text and other data) 60 days after. Reports not yet resolved, or with an unclaimed report reward, are kept until resolved/claimed and then deleted on the same schedule. When you delete your account, your reports and screenshots are deleted with it. You can email us to ask that the notification emails in the developer's mailbox be deleted too.</li>
+<li>Feedback: screenshots are deleted automatically 31 days after upload; if the report is resolved before then, its screenshots are deleted 30 days after it is resolved — whichever comes first, so screenshots are kept for at most 31 days. The whole report (text and other data) is deleted 60 days after it is resolved; reports not yet resolved, or with an unclaimed report reward, keep their text until resolved/claimed and are then deleted on the same schedule (screenshots are not kept longer and are still deleted within 31 days). When you delete your account, your reports and screenshots are deleted immediately with it. The view links in notification emails expire after 7 days; you can email us to ask that the notification emails in the developer's mailbox be deleted too.</li>
 <li>Ad consent record: stored on your phone; updated when you change it in "Privacy Options" or removed when you uninstall the Game.</li>
 </ul>
 
