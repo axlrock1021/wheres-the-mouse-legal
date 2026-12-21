@@ -23,13 +23,13 @@
 <h2>二、我們蒐集哪些資料</h2>
 <table>
 <tr><th>資料</th><th>什麼時候、為什麼</th></tr>
-<tr><td>裝置識別碼（遊戲自己產生的隨機 ID）</td><td>以「訪客」方式遊玩時，用來認出同一支手機上的同一個帳號、保存進度。<br>網頁版（在瀏覽器玩）沒有 Google 登入，只有訪客帳號：第一次開遊戲時會產生一組隨機的識別碼（以 <code>web-</code> 開頭），存在你這個瀏覽器的本機儲存空間（localStorage），用來找回你的進度。清除瀏覽器的網站資料、換瀏覽器或用無痕模式，這組識別碼就不見了，進度也找不回來。</td></tr>
+<tr><td>裝置識別碼（遊戲自己產生的隨機 ID）</td><td>以「訪客」方式遊玩時，用來認出同一支手機上的同一個帳號、保存進度。<br>網頁版（在瀏覽器玩）沒有 Google 登入，只有訪客帳號：第一次開遊戲時會產生一組隨機的識別碼（以 <code>web-</code> 開頭），存在你這個瀏覽器的本機儲存空間（localStorage），用來找回你的進度。清除瀏覽器的網站資料、換瀏覽器或用無痕模式，這組識別碼就不見了，進度也找不回來。<br>在 CrazyGames 上玩的網頁版，遊戲另外會透過 CrazyGames 的 SDK 把這組識別碼存進 CrazyGames 的遊戲存檔（Data Module）：你有登入 CrazyGames 的話，它會跟著你的 CrazyGames 帳號，換瀏覽器或換裝置登入同一個帳號就能找回進度；沒有登入的話，只存在你這個瀏覽器裡，之後登入時 CrazyGames 會把它帶進你的帳號。我們只存這組隨機識別碼，不存遊戲進度（進度在我們的伺服器），也不會讀取或保存你的 CrazyGames 使用者名稱、電子郵件或密碼。</td></tr>
 <tr><td>第三方帳號識別碼（Google 的使用者 ID）</td><td>你選擇用 Google 登入／綁定時，用來認出同一個帳號、跨裝置保存進度。我們只保存登入服務提供的帳號識別碼。用 Google 登入時，Google 傳來的登入憑證內含你的電子郵件地址，我們的伺服器只在驗證登入的當下暫時處理，驗證完就捨棄，不儲存、也不寫進伺服器日誌。我們不保存你的電子郵件、姓名，也不會取得你的密碼、聯絡人、貼文。</td></tr>
 <tr><td>遊戲資料</td><td>暱稱、頭像、關卡進度、星數、遊戲內貨幣與道具、簽到、每日登入日期、任務、成就、設定、公告已讀紀錄、手機時區。用來提供遊戲功能。</td></tr>
-<tr><td>購買紀錄</td><td>你透過 Google Play 購買商品時，Google Play 提供的訂單編號與購買憑證、商品、金額、時間、退款狀態。用來發放商品、處理退款、防止重複領取。付款資料（信用卡等）由 Google 處理，我們不會取得。</td></tr>
+<tr><td>購買紀錄</td><td>你透過 Google Play 購買商品時，Google Play 提供的訂單編號與購買憑證、商品、發放的鑽石數量、時間、退款狀態（我們不保存付款金額）。用來發放商品、處理退款、防止重複領取。付款資料（信用卡等）由 Google 處理，我們不會取得。</td></tr>
 <tr><td>廣告相關資料（手機版）</td><td>手機版使用 Google AdMob 顯示廣告（獎勵廣告、插頁廣告）。AdMob 會依其政策取得裝置的廣告識別碼、App set ID、IP 位址（可用來推估大致位置）、與廣告的互動，以及應用程式與 SDK 的效能和診斷資料（包括當機記錄（崩潰日誌）、應用程式啟動時間、停止回應率、耗電量），用於廣告、分析與防止詐欺。播放獎勵廣告時，遊戲會把你的玩家編號和一次性的廣告憑證編號交給 AdMob；看完後 Google 會把它們連同驗證簽章送回我們的伺服器，我們據此發放獎勵。詳見「四、廣告與同意」。</td></tr>
 <tr><td>網頁版的廣告相關資料（只有在 CrazyGames 上玩的網頁版）</td><td>在 CrazyGames 網站上玩的版本，廣告（獎勵廣告、過關之間的插頁廣告）由 CrazyGames 透過它的 SDK 提供。CrazyGames 會依它的隱私權政策收集 IP 位址、瀏覽器資訊、作業系統、使用者 ID，以及 Cookie 或網頁信標；它的廣告合作夥伴會拿到 IP 位址、廣告識別碼和個人化廣告的同意狀態。這些資料由 CrazyGames 和它的合作夥伴直接取得，不會經過我們的伺服器，我們也拿不到。</td></tr>
-<tr><td>技術資料</td><td>遊戲版本、作業系統、連線時的 IP 位址與請求紀錄（伺服器日誌，用來除錯、維護與防止濫用）。<br>在 CrazyGames 網頁版看完獎勵廣告領取獎勵時，我們的伺服器另外會記錄「你的 IP 位址經過加密雜湊後的值」和當天的領取次數，用來限制同一個網路每天可以領取的次數（防止濫用）。這筆紀錄不含原始的 IP 位址；雜湊值每天都不一樣，沒辦法用來跨天辨認你。</td></tr>
+<tr><td>技術資料</td><td>遊戲版本、作業系統、連線時的 IP 位址與請求紀錄（伺服器日誌，用來除錯、維護與防止濫用）。<br>在 CrazyGames 上玩的網頁版會讀取 CrazyGames 提供的瀏覽器語言，用來決定遊戲一開始顯示哪一種語言；你隨時可以在遊戲裡更改。<br>在 CrazyGames 網頁版看完獎勵廣告領取獎勵時，我們的伺服器另外會記錄「你的 IP 位址經過加密雜湊後的值」和當天的領取次數，用來限制同一個網路每天可以領取的次數（防止濫用）。這筆紀錄不含原始的 IP 位址；雜湊值每天都不一樣，沒辦法用來跨天辨認你。</td></tr>
 <tr><td>錯誤診斷資料</td><td>為了改善穩定性，遊戲在啟動、登入或遊戲進行中發生錯誤時，會傳送錯誤診斷資料（錯誤代碼或錯誤訊息的前幾行、發生在哪一步或哪個畫面、遊戲版本、平台、手機型號、系統版本、語言）到我們的伺服器，不包含玩家編號或其他可直接識別你的資料。</td></tr>
 <tr><td>意見回饋（抓蟲蟲、許願池）</td><td>你主動送出回報時：你寫的文字、你從相簿選的截圖（最多 3 張，可以不附）、玩家 ID、遊戲版本、手機型號、系統版本、最後玩的關卡，以及你是否勾選「想被公開表揚」。用來修正問題、評估許願、發放回報獎勵。截圖由你的手機直接上傳到 Google Cloud Storage（美國區域）保存，只有你本人能在遊戲內用短效連結看到。每筆回報會以通知信（透過 Gmail 寄送）寄到開發者信箱，信裡不附截圖，只附 7 天內有效的看圖連結。</td></tr>
 <tr><td>應用程式內評分、應用程式內更新</td><td>遊戲可能請 Google Play 跳出評分視窗或更新提示。這些由 Google Play 處理，本遊戲不會知道你有沒有評分、評了幾星。</td></tr>
@@ -82,7 +82,7 @@
 <ul>
 <li>Google Play 服務、Google Play 結帳（購買）、應用程式內評分與更新、Google 登入：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a></li>
 <li>Google AdMob（廣告）與 Google 的廣告合作夥伴（列在同意視窗裡）：<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 如何使用合作夥伴網站或應用程式的資訊</a>、<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 廣告政策</a></li>
-<li>CrazyGames（只有在 CrazyGames 上玩的網頁版；提供廣告與遊戲平台）：<a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener">CrazyGames 隱私權政策</a></li>
+<li>CrazyGames（只有在 CrazyGames 上玩的網頁版；提供廣告與遊戲平台，並保存上面說的訪客識別碼）：<a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener">CrazyGames 隱私權政策</a></li>
 <li>itch.io（只有在 itch.io 上玩的網頁版；提供遊戲網頁的空間）：<a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener">itch.io 隱私權政策</a></li>
 </ul>
 <p>除了上述服務與法律要求（例如主管機關依法要求）之外，我們不會把你的資料提供給其他人。</p>
@@ -102,13 +102,13 @@
 <h2>八、資料保存多久</h2>
 <ul>
 <li>帳號與遊戲資料：保存到你刪除帳號為止。</li>
-<li>購買紀錄：刪除帳號後，會以<strong>去識別化</strong>的方式保留（移除帳號識別碼、裝置識別碼、暱稱；只留訂單編號、購買憑證、商品、金額、時間與退款狀態），保存到法令要求保存交易紀錄的期間屆滿、而且不會再發生退款爭議為止。</li>
+<li>購買紀錄：刪除帳號後，會以<strong>去識別化</strong>的方式保留（移除帳號識別碼、裝置識別碼、暱稱；只留訂單編號、購買憑證、商品、發放的鑽石數量、時間與退款狀態），保存到法令要求保存交易紀錄的期間屆滿、而且不會再發生退款爭議為止。</li>
 <li>伺服器日誌（含 IP 位址）：保存一段合理期間（通常不超過 90 天）後由平台自動刪除。</li>
 <li>錯誤診斷資料：用來分析問題，最長保存 1 年。</li>
 <li>意見回饋：截圖在上傳後 31 天自動刪除；如果回報在那之前就處理完，截圖會在處理完成後 30 天刪除——兩者以先到的為準，所以截圖最長保存 31 天。整筆回報（文字與其他資料）在處理完成後 60 天刪除；還沒處理、或回報獎勵還沒領的回報，文字會保留到處理完、領完為止，再照上面的天數刪除（截圖不延長，照樣最晚 31 天刪除）。刪除帳號時，你的回報與截圖會立即一起刪除。通知信裡的看圖連結 7 天後失效；開發者信箱裡的通知信，你可以寫信要求一併刪除。</li>
 <li>廣告同意紀錄：存在你的手機上，移除遊戲或在「隱私權選項」更改時更新。</li>
 <li>網頁版廣告獎勵的 IP 雜湊紀錄：只用來計算當天的次數；超過 3 天的紀錄，會在之後有人領取網頁版廣告獎勵時自動刪除。</li>
-<li>網頁版訪客的識別碼：存在你的瀏覽器裡，清除網站資料就會刪除。伺服器上的遊戲資料不會跟著刪除，會保存到你刪除帳號為止（見第九節）。</li>
+<li>網頁版訪客的識別碼：存在你的瀏覽器裡，清除網站資料就會刪除。在 CrazyGames 上玩而且登入了 CrazyGames 的話，你的 CrazyGames 帳號裡也有一份，清除瀏覽器資料不會刪掉它；它由 CrazyGames 保存，保存多久依 CrazyGames 的隱私權政策。伺服器上的遊戲資料不會跟著刪除，會保存到你刪除帳號為止（見第九節）。</li>
 </ul>
 
 <h2>九、刪除帳號</h2>
@@ -156,13 +156,13 @@
 <h2>2. Data we collect</h2>
 <table>
 <tr><th>Data</th><th>When and why</th></tr>
-<tr><td>Device identifier (a random ID generated by the Game)</td><td>When you play as a guest, to recognize the same account on the same phone and keep your progress.<br>The web version (played in a browser) has no Google sign-in, only guest accounts: the first time you open the Game it generates a random identifier (starting with <code>web-</code>) and stores it in this browser's local storage (localStorage) so your progress can be found again. If you clear the browser's site data, switch browsers or use private browsing, the identifier is gone and the progress cannot be recovered.</td></tr>
+<tr><td>Device identifier (a random ID generated by the Game)</td><td>When you play as a guest, to recognize the same account on the same phone and keep your progress.<br>The web version (played in a browser) has no Google sign-in, only guest accounts: the first time you open the Game it generates a random identifier (starting with <code>web-</code>) and stores it in this browser's local storage (localStorage) so your progress can be found again. If you clear the browser's site data, switch browsers or use private browsing, the identifier is gone and the progress cannot be recovered.<br>In the web version played on CrazyGames, the Game also saves this identifier to CrazyGames' game save (Data Module) through the CrazyGames SDK. If you are signed in to CrazyGames, it follows your CrazyGames account, so signing in to the same account in another browser or on another device brings your progress back. If you are not signed in, it is kept only in this browser; when you sign in later, CrazyGames carries it over to your account. We save only this random identifier there, not your game progress (which is on our servers), and we do not read or store your CrazyGames username, email address or password.</td></tr>
 <tr><td>Third-party account identifier (Google user ID)</td><td>When you choose to sign in or link with Google, to recognize the same account across devices. We store only the account identifier provided by the sign-in service. When you sign in with Google, the sign-in credential Google sends contains your email address; our server processes it only temporarily, at the moment it verifies the sign-in, and then discards it — it is not stored and not written to server logs. We do not store your email address or name, and never receive your password, contacts or posts.</td></tr>
 <tr><td>Game data</td><td>Nickname, avatar, level progress, stars, in-game currency and items, check-ins, daily login dates, tasks, achievements, settings, notice read status, device time zone. Used to provide the Game.</td></tr>
-<tr><td>Purchase records</td><td>When you buy through Google Play: the order ID and purchase token provided by Google Play, the product, amount, time and refund status. Used to deliver products, handle refunds and prevent duplicate grants. Payment details (cards etc.) are handled by Google; we never receive them.</td></tr>
+<tr><td>Purchase records</td><td>When you buy through Google Play: the order ID and purchase token provided by Google Play, the product, the number of diamonds granted, time and refund status (we do not store the amount paid). Used to deliver products, handle refunds and prevent duplicate grants. Payment details (cards etc.) are handled by Google; we never receive them.</td></tr>
 <tr><td>Advertising data (mobile version)</td><td>The mobile version shows ads via Google AdMob (rewarded and interstitial). Under its own policies AdMob collects the device advertising ID, app set ID, IP address (which may be used to estimate general location), ad interactions, and performance and diagnostic data about the app and the SDK (including crash logs, app launch time, hang rate and energy usage), for advertising, analytics and fraud prevention. When a rewarded ad is shown, the Game passes your in-game player number and a one-time ad ticket number to AdMob; after you finish the ad, Google sends them back to our server with a verification signature so we can grant the reward. See "4. Ads and consent".</td></tr>
 <tr><td>Web advertising data (only the web version played on CrazyGames)</td><td>In the version played on the CrazyGames website, ads (rewarded ads and interstitial ads between levels) are provided by CrazyGames through its SDK. Under its own privacy policy CrazyGames collects IP address, browser information, operating system, user ID, and cookies or web beacons; its advertising partners receive IP address, advertising identifiers and your consent status for personalized ads. This data is obtained directly by CrazyGames and its partners; it does not pass through our servers and we do not receive it.</td></tr>
-<tr><td>Technical data</td><td>Game version, OS, IP address and request logs when connecting (server logs, for debugging, maintenance and abuse prevention).<br>When you claim a reward after watching a rewarded ad in the CrazyGames web version, our server also records a keyed hash of your IP address and the number of claims that day, to limit how many rewards one network can claim per day (abuse prevention). This record does not contain the original IP address; the hash is different every day, so it cannot be used to recognize you across days.</td></tr>
+<tr><td>Technical data</td><td>Game version, OS, IP address and request logs when connecting (server logs, for debugging, maintenance and abuse prevention).<br>The web version played on CrazyGames reads the browser language provided by CrazyGames to choose the language the Game first appears in; you can change it in the Game at any time.<br>When you claim a reward after watching a rewarded ad in the CrazyGames web version, our server also records a keyed hash of your IP address and the number of claims that day, to limit how many rewards one network can claim per day (abuse prevention). This record does not contain the original IP address; the hash is different every day, so it cannot be used to recognize you across days.</td></tr>
 <tr><td>Error diagnostics</td><td>To improve stability, when an error occurs during start-up, sign-in or gameplay, the Game sends error diagnostic data to our server (error code or the first few lines of the error message, the step or screen where it happened, game version, platform, device model, OS version, language). It does not include your player ID or other data that directly identifies you.</td></tr>
 <tr><td>Feedback (Bug Hunt, Wishing Well)</td><td>When you choose to send a report: the text you write, screenshots you pick from your photo library (up to 3, optional), player ID, game version, device model, OS version, the last level you played, and whether you ticked "public shout-out". Used to fix problems, evaluate wishes and grant report rewards. Screenshots are uploaded directly from your phone to Google Cloud Storage (United States region) and stored there; only you can view them in the Game, through short-lived links. Each report is emailed (via Gmail) to the developer's mailbox as a notification; the email does not contain the screenshots, only links to view them that expire after 7 days.</td></tr>
 <tr><td>In-app rating and in-app updates</td><td>The Game may ask Google Play to show its rating dialog or update prompt. These are handled by Google Play; the Game never learns whether you rated it or how many stars you gave.</td></tr>
@@ -215,7 +215,7 @@
 <ul>
 <li>Google Play services, Google Play Billing, in-app rating and updates, Google Sign-In: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
 <li>Google AdMob (ads) and Google's ad partners (listed in the consent message): <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>, <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google advertising policies</a></li>
-<li>CrazyGames (only the web version played on CrazyGames; provides ads and the game platform): <a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener">CrazyGames Privacy Policy</a></li>
+<li>CrazyGames (only the web version played on CrazyGames; provides ads and the game platform, and stores the guest identifier described above): <a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener">CrazyGames Privacy Policy</a></li>
 <li>itch.io (only the web version played on itch.io; hosts the game page): <a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener">itch.io Privacy Policy</a></li>
 </ul>
 <p>Apart from these services and where required by law (for example, a lawful request from an authority), we do not share your data with anyone.</p>
@@ -235,13 +235,13 @@
 <h2>8. Retention</h2>
 <ul>
 <li>Account and game data: until you delete your account.</li>
-<li>Purchase records: after account deletion they are kept in <strong>de-identified</strong> form (account ID, device ID and nickname removed; only order ID, purchase token, product, amount, time and refund status remain) until the legal period for keeping transaction records has expired and no refund dispute can arise.</li>
+<li>Purchase records: after account deletion they are kept in <strong>de-identified</strong> form (account ID, device ID and nickname removed; only order ID, purchase token, product, diamonds granted, time and refund status remain) until the legal period for keeping transaction records has expired and no refund dispute can arise.</li>
 <li>Server logs (including IP addresses): kept for a reasonable period (normally no more than 90 days), then deleted automatically by the platform.</li>
 <li>Error diagnostics: used to analyse problems and kept for at most 1 year.</li>
 <li>Feedback: screenshots are deleted automatically 31 days after upload; if the report is resolved before then, its screenshots are deleted 30 days after it is resolved — whichever comes first, so screenshots are kept for at most 31 days. The whole report (text and other data) is deleted 60 days after it is resolved; reports not yet resolved, or with an unclaimed report reward, keep their text until resolved/claimed and are then deleted on the same schedule (screenshots are not kept longer and are still deleted within 31 days). When you delete your account, your reports and screenshots are deleted immediately with it. The view links in notification emails expire after 7 days; you can email us to ask that the notification emails in the developer's mailbox be deleted too.</li>
 <li>Ad consent record: stored on your phone; updated when you change it in "Privacy Options" or removed when you uninstall the Game.</li>
 <li>Hashed IP records for web ad rewards: used only to count claims for the day; records older than 3 days are deleted automatically the next time someone claims a web ad reward.</li>
-<li>Web guest identifier: stored in your browser and removed when you clear the site data. The game data on our servers is not deleted with it; it is kept until you delete your account (see section 9).</li>
+<li>Web guest identifier: stored in your browser and removed when you clear the site data. If you play on CrazyGames while signed in, your CrazyGames account also holds a copy, which is not removed when you clear your browser data; it is stored by CrazyGames and kept according to CrazyGames' privacy policy. The game data on our servers is not deleted with it; it is kept until you delete your account (see section 9).</li>
 </ul>
 
 <h2>9. Deleting your account</h2>
